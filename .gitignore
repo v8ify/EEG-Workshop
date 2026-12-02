@@ -1,0 +1,7 @@
+.vent
+*.pdf
+*.md
+Software_Libraries/
+/**/__pycache__/
+/**/.ipynb_checkpoints/
+*.zip
